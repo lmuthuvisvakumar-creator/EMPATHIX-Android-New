@@ -1,0 +1,1 @@
+# EMPATHIX ProGuard Rules
